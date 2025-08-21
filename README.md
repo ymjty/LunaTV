@@ -162,6 +162,7 @@ services:
       - AUTH_TOKEN=授权码
 ```
 以下docker run方式
+
 docker run -d \
   --name moontv-core \
   -p 3000:3000 \
