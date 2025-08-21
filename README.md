@@ -161,6 +161,18 @@ services:
       - UPSTASH_TOKEN=上面的 TOKEN
       - AUTH_TOKEN=授权码
 ```
+以下docker run方式
+docker run -d \
+  --name moontv-core \
+  -p 3000:3000 \
+  -e USERNAME=ID \
+  -e PASSWORD=PASSWORD \
+  -e NEXT_PUBLIC_STORAGE_TYPE=upstash \
+  -e UPSTASH_URL=https://upstash链接 \
+  -e UPSTASH_TOKEN=token \
+  -e AUTH_TOKEN=授权码 \
+  --restart unless-stopped \
+  ghcr.io/moontechlab/lunatv:latest
 
 ## 配置文件
 
